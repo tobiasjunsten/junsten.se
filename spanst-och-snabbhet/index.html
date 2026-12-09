@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spänst- och snabbhetspass för Utbynäs SK P12 Blå. Fyra övningar i två varv.">
+  <title>Spänst och snabbhet | Utbynäs SK P12 Blå</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #122335;
+      background: #edf2f7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 1rem; }
+    header, section, li { border-radius: 1rem; }
+    header { background: #102942; color: white; padding: clamp(1.25rem, 5vw, 2.5rem); }
+    header p { margin: 0; }
+    .team { color: #b6d8ff; font-weight: 700; }
+    h1 { font-size: clamp(2.15rem, 7vw, 3.65rem); line-height: 1.04; margin: .55rem 0 1rem; letter-spacing: -.045em; }
+    h2 { font-size: 1.25rem; line-height: 1.25; margin: 0 0 .4rem; }
+    p { line-height: 1.55; margin: 0; }
+    section { padding: 1rem 1.2rem; background: #dceafa; margin-block: 1rem; }
+    section p + p { margin-top: .3rem; }
+    ol { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; counter-reset: exercise; }
+    li { counter-increment: exercise; background: white; padding: 1rem; display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: .75rem; }
+    li::before {
+      content: counter(exercise);
+      display: grid;
+      place-items: center;
+      height: 2rem;
+      border-radius: .45rem;
+      background: #164b80;
+      color: white;
+      font-weight: 750;
+    }
+    .dose { color: #164b80; font-weight: 750; margin-bottom: .28rem; }
+    details { margin-top: .5rem; }
+    summary { cursor: pointer; color: #164b80; font-weight: 700; min-height: 44px; padding-block: .7rem; }
+    summary:focus-visible, a:focus-visible, video:focus-visible { outline: 3px solid #e8a82f; outline-offset: 3px; }
+    video { display: block; width: min(100%, 22rem); max-height: 66vh; background: #101c29; border-radius: .5rem; margin: .8rem auto; }
+    .fallback { color: #133f70; display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="team">Utbynäs SK P12 Blå</p>
+      <h1>Spänst och snabbhet</h1>
+      <p><strong>Kör två varv.</strong> Gör övning 1–4 i ordning. Upprepa hela följden en gång.</p>
+    </header>
+
+    <section aria-labelledby="warmup">
+      <h2 id="warmup">Uppvärmning och vila</h2>
+      <p>Jogga lätt på stället i 3 minuter.</p>
+      <p>Vila 1 minut mellan övningarna.</p>
+    </section>
+
+    <ol aria-label="Övningar">
+      <li><div>
+        <h2>Spänsthopp från stol</h2>
+        <p class="dose">10 hopp</p>
+        <p>Börja sittande. Skjut ifrån med båda fötterna och hoppa rakt upp. Sätt dig igen inför nästa hopp.</p>
+        <details name="teknik">
+          <summary>Se teknikfilm · 8 sek</summary>
+          <video controls playsinline preload="none" poster="stolhopp.jpg" aria-label="1. Spänsthopp från stol" src="stolhopp.mp4">
+            <track kind="captions" src="stolhopp.vtt" srclang="sv" label="Svenska" default>
+          </video>
+          <a class="fallback" href="stolhopp.mp4">Öppna klippet i egen spelare</a>
+        </details>
+      </div></li>
+      <li><div>
+        <h2>Snabba fötter i en åtta</h2>
+        <p class="dose">8 varv åt varje håll</p>
+        <p>Ta korta, snabba steg i en åtta runt två markeringar. Byt håll efter åtta varv.</p>
+        <details name="teknik">
+          <summary>Se teknikfilm · 8 sek</summary>
+          <video controls playsinline preload="none" poster="attan.jpg" aria-label="2. Snabba fötter i en åtta" src="attan.mp4">
+            <track kind="captions" src="attan.vtt" srclang="sv" label="Svenska" default>
+          </video>
+          <a class="fallback" href="attan.mp4">Öppna klippet i egen spelare</a>
+        </details>
+      </div></li>
+      <li><div>
+        <h2>Spänsthopp på tå</h2>
+        <p class="dose">20 hopp</p>
+        <p>Hoppa med båda fötterna. Tryck ifrån snabbt och explosivt med framfoten.</p>
+        <details name="teknik">
+          <summary>Se teknikfilm · 8 sek</summary>
+          <video controls playsinline preload="none" poster="tahopp.jpg" aria-label="3. Spänsthopp på tå" src="tahopp.mp4">
+            <track kind="captions" src="tahopp.vtt" srclang="sv" label="Svenska" default>
+          </video>
+          <a class="fallback" href="tahopp.mp4">Öppna klippet i egen spelare</a>
+        </details>
+      </div></li>
+      <li><div>
+        <h2>Snabba enbenshopp över linje</h2>
+        <p class="dose">20 hopp åt ett håll</p>
+        <p>Ha bakfoten på en stol. Hoppa snabbt i sidled över linjen med foten i golvet. Gå tillbaka till startläget efter varje hopp. Räkna bara hoppen över linjen åt det håll du har valt.</p>
+        <details name="teknik">
+          <summary>Se teknikfilm · 8 sek</summary>
+          <p>Filmen visar en variant med bakfoten på stolen. Använd samma fotplacering när du hoppar över din linje.</p>
+          <video controls playsinline preload="none" poster="enbenshopp.jpg" aria-label="4. Variant med bakfoten på stolen" src="enbenshopp.mp4">
+            <track kind="captions" src="enbenshopp.vtt" srclang="sv" label="Svenska" default>
+          </video>
+          <a class="fallback" href="enbenshopp.mp4">Öppna klippet i egen spelare</a>
+        </details>
+      </div></li>
+    </ol>
+
+  </main>
+  <script>
+    document.querySelectorAll('details').forEach(section => {
+      const video = section.querySelector('video');
+      section.addEventListener('toggle', () => {
+        if (section.open) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
